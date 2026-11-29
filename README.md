@@ -3,6 +3,23 @@ Discord Utilities is a software made by me and AI (specifically ChatGPT), the AI
 
 You may modify this in any way, if you decide to reupload this then you must credit me.
 
+## Info
+
+### General
+
+This is a Utility for discord, it allows various things that might be of use.
+You can make accounts in this app, everything is local to your device and is open source to prove that.
+The general usage is logging messages, logging into bots, sending messages via webhooks, styling profiles, etc
+
+## Extra
+
+Please report any issues, bugs or problems and i will attempt to fix it! (most likely with AI unless token-related due to AIs restrictions)
+
+## Debug / Advanced
+
+This section will involve sensitive information that you should NOT share with anyone, for example Discord Login Tokens / User Secret Tokens.
+It will provide access to logging in using a token and logging your token, we are not reliable for whatever you do with your token or what happens if you share your token as you have been warned of the consequences of doing so.
+
 ## Terms
 
 ### Disclaimer of Liability
