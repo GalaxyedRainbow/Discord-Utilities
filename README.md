@@ -3,6 +3,8 @@ Discord Utilities is a software made by me and AI (specifically ChatGPT), the AI
 
 You may modify this in any way, if you decide to reupload this then you must credit me.
 
+This app was created with ChatGPT and was tested on Windows 10 Home edition. Whether it will work on different versions i do not know, Please keep this in mind when using Discord Utilities.
+
 ## Info
 
 ### General
